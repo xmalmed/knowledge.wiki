@@ -50,10 +50,10 @@ To disable firewalld, execute the following command as root or using sudo:
 `firewall-cmd` for manipulation
 
 
-### Also check `/etc/docker/daemon.json`
+## Also check `/etc/docker/daemon.json`
 
 
-### Not working fix
+## Not working fix
 
 `sudo pkill docker`
 
@@ -62,6 +62,25 @@ To disable firewalld, execute the following command as root or using sudo:
 `sudo ifconfig docker0 down`
 
 `sudo brctl delbr docker0`
+
+## Unknow DNS in containers
+list od dns:
+
+* `( nmcli dev list || nmcli dev show ) 2>/dev/null | grep DNS`
+* `fgrep hosts: /etc/nsswitch.conf `
+* `cat /etc/resolv.conf `
+
+Add DNS to `/etc/docker/daemon.json` and restart all docker services
+
+```
+{
+  "dns": ["10.140.26.10", "8.8.8.8"] // 10.140.26.10 is value of your dns
+}
+```
+
+
+
+
 
 
 
