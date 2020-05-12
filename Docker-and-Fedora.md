@@ -32,7 +32,9 @@ or add it to:
 
 
 ## net forward
-`sysctl -w net.ipv4.ip_forward=1`
+* `sysctl -w net.ipv4.ip_forward=1`
+* `sysctl net.ipv4.ip_forward=1`
+* `sysctl net.ipv4.conf.all.forwarding=1`
 
 Can be set in `/etc/sysctl.conf`
 
