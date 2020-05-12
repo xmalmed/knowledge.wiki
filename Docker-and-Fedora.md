@@ -1,0 +1,56 @@
+# Fedora 32:
+https://computingforgeeks.com/how-to-install-docker-on-fedora/
+
+https://github.com/docker/compose/releases
+
+
+## Alternatives: 
+Podman
+
+## Problems
+Docker-compose - no access to internet from created network
+
+To enable to see another containers in the same network:
+
+`sysctl net.bridge.bridge-nf-call-arptables = 1`
+
+`sysctl net.bridge.bridge-nf-call-ip6tables = 1`
+
+`sysctl net.bridge.bridge-nf-call-iptables = 1`
+
+or add it to:
+
+`/etc/sysctl.conf`
+
+`# libvirt: https://wiki.libvirt.org/page/Net.bridge.bridge-nf-call_and_sysctl.conf`
+
+`net.bridge.bridge-nf-call-iptables=0`
+
+`net.bridge.bridge-nf-call-ip6tables=0`
+
+`net.bridge.bridge-nf-call-arptables=0`
+
+
+## net forward
+`sysctl -w net.ipv4.ip_forward=1`
+
+Can be set in `/etc/sysctl.conf`
+
+
+## Firewalld and iptable
+
+iptable - rules, show: `sudo iptable -L`
+
+firewalld (Dynamic Firewall Manager) tool provides a dynamically managed firewall. The tool enables network/firewall zones to define the trust level of network connections and/or interfaces. It has support both for IPv4 and IPv6 firewall settings. Also, it supports Ethernet bridges and allow you to separate between runtime and permanent configuration options. Finally, it supports an interface for services or applications to add firewall rules directly.
+
+To disable firewalld, execute the following command as root or using sudo:
+
+`systemctl disable firewalld;`
+
+`firewall-cmd` for manipulation
+
+
+### Also check `/etc/docker/daemon.json`
+
+https://docs.docker.com/engine/reference/commandline/dockerd/
+
