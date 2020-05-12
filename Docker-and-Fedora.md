@@ -52,5 +52,16 @@ To disable firewalld, execute the following command as root or using sudo:
 
 ### Also check `/etc/docker/daemon.json`
 
-https://docs.docker.com/engine/reference/commandline/dockerd/
+
+### Not working fix
+
+`sudo pkill docker`
+
+`sudo iptables -t nat -F`
+
+`sudo ifconfig docker0 down`
+
+`sudo brctl delbr docker0`
+
+
 
