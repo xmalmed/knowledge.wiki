@@ -1,3 +1,6 @@
+# Fedora archive
+http://mirrors.fedoraproject.org/
+
 # Mount home
 Edit `sudo cat /etc/fstab` like 
 
@@ -14,8 +17,12 @@ Allow another repos in Fedora (chrome, pycharm, ...)
 
 * Firefox -> login
 * Docker
-* * https://computingforgeeks.com/how-to-install-docker-on-fedora/
-* * https://docs.docker.com/engine/install/fedora/
+  * https://computingforgeeks.com/how-to-install-docker-on-fedora/
+  * https://docs.docker.com/engine/install/fedora/
+  * issue: Service 'web' failed to build: cgroups: cgroup mountpoint does not exist: unknown
+    fix:
+    `sudo mkdir /sys/fs/cgroup/systemd`
+    `sudo mount -t cgroup -o none,name=systemd cgroup /sys/fs/cgroup/systemd`
 *
 
 
