@@ -19,13 +19,6 @@ Allow another repos in Fedora (chrome, pycharm, ...)
 * Docker
   * https://computingforgeeks.com/how-to-install-docker-on-fedora/
   * https://docs.docker.com/engine/install/fedora/
-  * issue: Service 'web' failed to build: cgroups: cgroup mountpoint does not exist: unknown
-    fix:
-    `sudo mkdir /sys/fs/cgroup/systemd`
-    `sudo mount -t cgroup -o none,name=systemd cgroup /sys/fs/cgroup/systemd`
-  * https://github.com/docker/for-linux/issues/955
-  * firewall-cmd --permanent --zone=trusted --add-interface=docker0
-    firewall-cmd --reload
 *
 
 
