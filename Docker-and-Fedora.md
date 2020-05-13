@@ -3,6 +3,22 @@ https://computingforgeeks.com/how-to-install-docker-on-fedora/
 
 https://github.com/docker/compose/releases
 
+## Fixes
+
+**cgroup**
+
+`$ sudo grubby --update-kernel=ALL --args="systemd.unified_cgroup_hierarchy=0"`
+
+or
+
+`sudo mkdir /sys/fs/cgroup/systemd`
+`sudo mount -t cgroup -o none,name=systemd cgroup /sys/fs/cgroup/systemd`
+
+** firewalld **
+
+* https://github.com/docker/for-linux/issues/955
+* firewall-cmd --permanent --zone=trusted --add-interface=docker0
+  firewall-cmd --reload
 
 ## Alternatives: 
 Podman
@@ -12,11 +28,9 @@ Docker-compose - no access to internet from created network
 
 To enable to see another containers in the same network:
 
-`sysctl net.bridge.bridge-nf-call-arptables = 1`
-
-`sysctl net.bridge.bridge-nf-call-ip6tables = 1`
-
-`sysctl net.bridge.bridge-nf-call-iptables = 1`
+* `sysctl net.bridge.bridge-nf-call-arptables=1`
+* `sysctl net.bridge.bridge-nf-call-ip6tables=1`
+* `sysctl net.bridge.bridge-nf-call-iptables=1`
 
 or add it to:
 
@@ -24,11 +38,9 @@ or add it to:
 
 `# libvirt: https://wiki.libvirt.org/page/Net.bridge.bridge-nf-call_and_sysctl.conf`
 
-`net.bridge.bridge-nf-call-iptables=0`
-
-`net.bridge.bridge-nf-call-ip6tables=0`
-
-`net.bridge.bridge-nf-call-arptables=0`
+* `net.bridge.bridge-nf-call-iptables=0`
+* `net.bridge.bridge-nf-call-ip6tables=0`
+* `net.bridge.bridge-nf-call-arptables=0`
 
 
 ## net forward
