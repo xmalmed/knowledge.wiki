@@ -41,6 +41,12 @@ Can be set in `/etc/sysctl.conf`
 
 ## Firewalld and iptable
 
+https://github.com/docker/for-linux/issues/955
+```
+firewall-cmd --permanent --zone=trusted --add-interface=docker0
+firewall-cmd --reload
+```
+
 iptable - rules, show: `sudo iptables -L`
 
 firewalld (Dynamic Firewall Manager) tool provides a dynamically managed firewall. The tool enables network/firewall zones to define the trust level of network connections and/or interfaces. It has support both for IPv4 and IPv6 firewall settings. Also, it supports Ethernet bridges and allow you to separate between runtime and permanent configuration options. Finally, it supports an interface for services or applications to add firewall rules directly.
