@@ -12,15 +12,35 @@ Allow another repos in Fedora (chrome, pycharm, ...)
 
 # Need to do
 
-Firefox -> login
+* Firefox -> login
+* Docker
+* * https://computingforgeeks.com/how-to-install-docker-on-fedora/
+* * https://docs.docker.com/engine/install/fedora/
+*
+
 
 ### Install
+* docker-compose
 * vlc
 * gimp
 * inkscape
 * audacity
 * gitkraken
-* 
+* idea
+* slack - https://slack.com/intl/en-cz/downloads/linux
 
+### App launcher
+/usr/share/applications
 
+**idea.desktop**
+```
+[Desktop Entry]
+Name=Idea
+StartupWMClass=Idea
+Exec=/opt/idea/bin/idea.sh
+Icon=/opt/idea/bin/idea.png
+Type=Application
+StartupNotify=false
+Categories=idk;
+```
 
