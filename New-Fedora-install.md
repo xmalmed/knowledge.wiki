@@ -23,6 +23,9 @@ Allow another repos in Fedora (chrome, pycharm, ...)
     fix:
     `sudo mkdir /sys/fs/cgroup/systemd`
     `sudo mount -t cgroup -o none,name=systemd cgroup /sys/fs/cgroup/systemd`
+  * https://github.com/docker/for-linux/issues/955
+  * firewall-cmd --permanent --zone=trusted --add-interface=docker0
+    firewall-cmd --reload
 *
 
 
