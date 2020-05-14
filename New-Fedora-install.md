@@ -2,7 +2,7 @@
 http://mirrors.fedoraproject.org/
 
 # Mount home
-Edit `sudo cat /etc/fstab` like 
+Edit `sudo vim /etc/fstab` like 
 
 `/dev/sdb1		/home		ext4		defaults		0 2`
 
@@ -19,7 +19,8 @@ Allow another repos in Fedora (chrome, pycharm, ...)
 * Docker
   * https://computingforgeeks.com/how-to-install-docker-on-fedora/
   * https://docs.docker.com/engine/install/fedora/
-*
+* 
+
 
 
 ### Install
@@ -28,9 +29,13 @@ Allow another repos in Fedora (chrome, pycharm, ...)
 * gimp
 * inkscape
 * audacity
-* gitkraken
+* gitkraken - https://www.gitkraken.com/download/linux-rpm
 * idea
 * slack - https://slack.com/intl/en-cz/downloads/linux
+* gnome-tweaks
+* vim
+* remmina
+* tigervnc
 
 ### App launcher
 /usr/share/applications
