@@ -29,6 +29,9 @@ Allow another repos in Fedora (chrome, pycharm, ...)
 * `rvm use 2.1.3`
   * `gem install bundler -v 1.17.3`
   * `bundle install` at clound_console_rails.
+* github: aws_federation_tool
+  * git pull
+  * pip install -r requirements.txt
 * AWS CLI
   * https://docs.aws.amazon.com/cli/latest/userguide/install-cliv2-linux.html
 
