@@ -19,6 +19,8 @@ Allow another repos in Fedora (chrome, pycharm, ...)
 * Docker
   * https://computingforgeeks.com/how-to-install-docker-on-fedora/
   * https://docs.docker.com/engine/install/fedora/
+* Postgress
+  * https://computingforgeeks.com/how-to-install-postgresql-on-fedora/
 * RVM 
   * https://rvm.io/rvm/install
   * re-install ruby versions: `rvm remove 2.1.3`; `rvm install 2.1.3` 
@@ -26,6 +28,7 @@ Allow another repos in Fedora (chrome, pycharm, ...)
 * `rvm use 2.1.3`
   * `gem install bundler -v 1.17.3`
   * `bundle install` at clound_console_rails.
+
 
 
 
