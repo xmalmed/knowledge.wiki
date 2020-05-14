@@ -21,6 +21,7 @@ Allow another repos in Fedora (chrome, pycharm, ...)
   * https://docs.docker.com/engine/install/fedora/
 * Postgress
   * https://computingforgeeks.com/how-to-install-postgresql-on-fedora/
+  * `sudo dnf install libpq-devel` (needed for bundle install)
 * RVM 
   * https://rvm.io/rvm/install
   * re-install ruby versions: `rvm remove 2.1.3`; `rvm install 2.1.3` 
