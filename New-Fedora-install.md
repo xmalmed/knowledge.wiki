@@ -1,6 +1,10 @@
 # Fedora archive
 http://mirrors.fedoraproject.org/
 
+# sshd
+`sudo systemctl enable sshd`
+`sudo systemctl start sshd`
+
 # Mount home
 Edit `sudo vim /etc/fstab` like 
 
