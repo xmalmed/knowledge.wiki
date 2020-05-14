@@ -56,6 +56,8 @@ Allow another repos in Fedora (chrome, pycharm, ...)
 * vim
 * remmina
 * tigervnc
+* tigervnc-server
+* htop
 
 ### App launcher
 /usr/share/applications (all users)
