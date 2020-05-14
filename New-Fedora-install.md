@@ -44,7 +44,9 @@ Allow another repos in Fedora (chrome, pycharm, ...)
 * tigervnc
 
 ### App launcher
-/usr/share/applications
+/usr/share/applications (all users)
+~/.local/share/applications (malmed user) -> home setting
+
 
 **idea.desktop**
 ```
