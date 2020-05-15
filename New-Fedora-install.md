@@ -39,7 +39,7 @@ Allow another repos in Fedora (chrome, pycharm, ...)
 * AWS CLI
   * https://docs.aws.amazon.com/cli/latest/userguide/install-cliv2-linux.html
 * VPN - Multi-protocol VPN client(openconnect -installed) -> Palo Alto Networks GlobalProtect
-
+* Tor - JIRA
 
 
 
