@@ -39,7 +39,6 @@ Allow another repos in Fedora (chrome, pycharm, ...)
 * AWS CLI
   * https://docs.aws.amazon.com/cli/latest/userguide/install-cliv2-linux.html
 * VPN - Multi-protocol VPN client(openconnect -installed) -> Palo Alto Networks GlobalProtect
-* Tor - JIRA
 
 
 
@@ -51,13 +50,20 @@ Allow another repos in Fedora (chrome, pycharm, ...)
 * audacity
 * gitkraken - https://www.gitkraken.com/download/linux-rpm
 * idea
-* slack - https://slack.com/intl/en-cz/downloads/linux
 * gnome-tweaks
-* vim
+* vim, gvim, nano
 * remmina
 * tigervnc
 * tigervnc-server
 * htop
+* nautilus-image-converter
+* Tor
+
+### Install with Flathub 
+* Discord
+* Slack
+* Teams
+
 
 ### App launcher
 /usr/share/applications (all users)
