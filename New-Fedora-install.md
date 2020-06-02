@@ -64,6 +64,18 @@ Allow another repos in Fedora (chrome, pycharm, ...)
 * Slack
 * Teams
 
+### sync
+/etc/hosts: 192.168.0.101 madness
+
+crontab -e: 0 20 * * * /home/malmed/bin/rsync-madness.sh
+
+
+### zsh
+chsh -> install
+
+chsh -s `which zsh`
+
+
 
 ### App launcher
 /usr/share/applications (all users)
