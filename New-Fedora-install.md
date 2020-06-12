@@ -23,6 +23,10 @@ Allow another repos in Fedora (chrome, pycharm, ...)
 * Docker
   * https://computingforgeeks.com/how-to-install-docker-on-fedora/
   * https://docs.docker.com/engine/install/fedora/
+    * Do not forget to change cgroup:
+    * `sudo sed -i '/^GRUB_CMDLINE_LINUX/ s/"$/ systemd.unified_cgroup_hierarchy=0"/' /etc/default/grub`
+    * `sudo grub2-mkconfig -o /boot/efi/EFI/fedora/grub.cfg`
+    * reboot
 * Postgress
   * https://computingforgeeks.com/how-to-install-postgresql-on-fedora/
   * `sudo dnf install libpq-devel` (needed for bundle install)
@@ -33,6 +37,7 @@ Allow another repos in Fedora (chrome, pycharm, ...)
 * `rvm use 2.1.3`
   * `gem install bundler -v 1.17.3`
   * `bundle install` at clound_console_rails.
+    * ? rvm pkg install openssl ?, rvm reinstall all --force ?
 * github: aws_federation_tool
   * git pull
   * pip install -r requirements.txt
