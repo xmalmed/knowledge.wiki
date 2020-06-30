@@ -12,4 +12,5 @@ see [new install Fedora](https://github.com/xmalmed/knowledge/wiki/New-Fedora-in
 * npm config set @solarwinds:registry http://dev-brn-art-02.swdev.local:8081/artifactory/api/npm/npm
 * ng add @solarwinds/nova-bits
 * ng add @angular/localize
+* sudo npm install -g @angular/cli
 * npm install @solarwinds/nova-bits
